@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="media/marca/logo-nucleo-deck-ki.png" alt="Isotipo de NÚCLEO DECK KI" width="150"><br>
+  <img src="media/marca/marca-nucleo-deck-ki-v1.png" alt="NÚCLEO DECK KI V1" width="520">
+</p>
+
 # NÚCLEO DECK KI V1
 
 **Intelligent Touch Control System · TECTONICASTUDIO AI**
@@ -52,6 +57,22 @@ El sistema tiene dos piezas que trabajan juntas:
 | App NÚCLEO DECK KI | Teléfono o tableta Android | Muestra los botones y envía las órdenes |
 | NÚCLEO Deck para Windows | Computadora | Recibe las órdenes y las ejecuta |
 
+## El deck en uso
+
+![NÚCLEO DECK KI funcionando en un teléfono real](media/fotos/deck-en-telefono-real.jpg)
+
+**Foto real:** el deck funcionando en un teléfono, enlazado a la computadora, con los iconos de los
+programas instalados.
+
+![El deck manejado con el dedo en un teléfono real](media/video/deck-en-telefono-real.gif)
+
+**Grabación real:** un toque por botón y el paso entre secciones con el dedo.
+
+![Estación de trabajo con NÚCLEO DECK KI](media/fotos/estacion-de-trabajo-concepto.jpg)
+
+**Imagen conceptual:** así se integra el deck en una estación de trabajo. Es una ilustración de
+referencia, no una fotografía.
+
 ## Capturas de la interfaz
 
 ### El deck en el teléfono
@@ -75,11 +96,12 @@ cada botón muestra el icono real del programa o de la página que abre.
 
 ## Video demostrativo
 
-- [Ver el video de la interfaz (MP4, 33 s)](media/video/demo-nucleo-deck-ki.mp4)
+- [El deck en un teléfono real (MP4, 29 s)](media/video/deck-en-telefono-real.mp4): grabación del producto funcionando.
+- [Recorrido por la interfaz (MP4, 33 s)](media/video/demo-nucleo-deck-ki.mp4): grabación de la interfaz en modo demostración.
+- [Video promocional (MP4, 10 s)](media/video/video-promocional-concepto.mp4): pieza conceptual de presentación.
 
-El video recorre la intro, el toque sobre un botón, el cambio de sección con efecto de hoja,
+El recorrido muestra la intro, el toque sobre un botón, el cambio de sección con efecto de hoja,
 la programación de un botón, la reorganización por arrastre y el Agente KI.
-Es una grabación de la interfaz en modo demostración.
 
 ## Qué hace
 
@@ -107,6 +129,13 @@ Es una grabación de la interfaz en modo demostración.
 | Funciona sin internet | Sí: la comunicación es local entre el teléfono y la computadora |
 | Idioma | Español |
 
+## Documentación
+
+- [Documentación de producto (PDF, 12 páginas)](docs/NUCLEO-DECK-KI-V1-Documentacion-de-producto.pdf):
+  visión, identidad visual, navegación, interacción, conectividad, IA administradora, arquitectura
+  y reutilización de hardware. Es la especificación conceptual del 10 de diciembre de 2026, anterior
+  a la versión en pruebas; donde difieran, vale lo descrito en esta página.
+
 ## Estado del proyecto
 
 NÚCLEO DECK KI V1 está en desarrollo y en pruebas internas. Las funciones mostradas corresponden
@@ -124,5 +153,5 @@ anunciará cuando esté confirmada.
 Copyright © 2027 TECTONICASTUDIO AI. Todos los derechos reservados.
 Consulta [LICENCIA.md](LICENCIA.md).
 
-Las marcas y nombres de productos de terceros que aparecen en las capturas pertenecen a sus
+Las marcas y nombres de productos de terceros que aparecen en las capturas, fotos y videos pertenecen a sus
 respectivos dueños y se muestran solo como ejemplos de uso.
