@@ -13,20 +13,43 @@
 
 ## Descripción del proyecto
 
-NÚCLEO DECK KI convierte un teléfono Android en un panel táctil de control para la computadora.
-Se coloca junto al teclado y cada botón de su pantalla abre un programa, una página web o un atajo
-en la computadora con un solo toque.
+NÚCLEO DECK KI le da una segunda vida a los teléfonos y tabletas Android que ya no se usan.
+Ese equipo guardado en una gaveta pasa a ser un panel táctil de control para la computadora:
+se coloca junto al teclado y cada botón de su pantalla abre un programa, una página web o un atajo
+con un solo toque.
 
 Es la idea de los decks de escritorio que usan streamers y estudios, con una diferencia: no hace falta
-comprar otro aparato. Sirve el teléfono que ya tienes, incluido el que quedó guardado en una gaveta.
+comprar otro aparato.
 
 > No fabricamos otro dispositivo. Devolvemos utilidad a uno que ya existe.
+
+## Segunda vida para equipos en desuso
+
+Casi todos tenemos un teléfono o una tableta que funciona, pero ya no es el de diario.
+NÚCLEO DECK KI lo convierte en hardware útil para el puesto de trabajo:
+
+- **Colocación.** El equipo queda fijo sobre el escritorio, conectado a su cargador, como un mando siempre a la vista.
+- **Disparo.** Un toque lanza el programa, la página o el atajo en la computadora.
+- **Orquestación.** Varios botones, secciones y equipos ordenan las herramientas de todo un setup.
+
+Para quién está pensado:
+
+| Dónde | Para qué |
+|---|---|
+| Setups de streaming y creación de contenido | Lanzar programas, escenas y atajos sin soltar lo que se está haciendo |
+| Laboratorios y aulas de computación | Reutilizar equipos viejos como mandos de cada puesto |
+| Estudios de diseño y arquitectura | Tener las herramientas de trabajo a un toque |
+| Oficinas y escritorios personales | Ordenar el correo, el navegador y las páginas de cada día |
+
+Menos gasto, porque el equipo ya está pagado, y menos basura electrónica, porque un aparato olvidado
+vuelve a trabajar. La aplicación detecta el equipo y ajusta sola sus efectos para responder con fluidez
+también en modelos de hace varios años.
 
 El sistema tiene dos piezas que trabajan juntas:
 
 | Pieza | Dónde va | Qué hace |
 |---|---|---|
-| App NÚCLEO DECK KI | Teléfono Android | Muestra los botones y envía las órdenes |
+| App NÚCLEO DECK KI | Teléfono o tableta Android | Muestra los botones y envía las órdenes |
 | NÚCLEO Deck para Windows | Computadora | Recibe las órdenes y las ejecuta |
 
 ## Capturas de la interfaz
@@ -74,7 +97,7 @@ Es una grabación de la interfaz en modo demostración.
 
 | Aspecto | Detalle |
 |---|---|
-| Teléfono | Android 6.0 o superior |
+| Teléfono o tableta | Android 6.0 o superior |
 | Computadora | Windows 10 u 11 |
 | Conexión | Cable USB o red WiFi local |
 | Pantalla | Se adapta a la proporción de cada teléfono (16:9, 18:9, 20:9) en horizontal |
